@@ -1,0 +1,7 @@
+{
+  "name": "2Salary Arrear Pro",
+  "description": "Calculate 100% salary arrears for the three-year probation period (70%, 80%, 90% pay steps) using AI-powered payslip analysis.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
